@@ -151,6 +151,7 @@ eu usei o ip route eip addr show pra ver as informações de rede da VM e e depo
 > ![netstat](/prints/q3_netstat_listening.png.png)
 ![virtualBox](/prints/q3_regra_virtualbox.png)
 > ![ssh](/prints/q3_ssh_w.png)
+> Configurei um redirecionamento de portas no VirtualBox mapeando a porta 5222 do Windows  para a máquina virtual Ubuntu validou-se a abertura da porta com netstat e acedeu-se remotamente ao servidor via SSH, confirmando a sessão ativa através do comando
 ---
 
 ### 👥 QUESTÃO 4: Criação dos Usuários
