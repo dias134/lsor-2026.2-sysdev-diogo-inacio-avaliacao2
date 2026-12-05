@@ -171,9 +171,9 @@ eu usei o ip route eip addr show pra ver as informações de rede da VM e e depo
 
 > **🖼️ PRINTS:** `q4_adduser.png` (criação do **seu** usuário) e `q4_usuarios.png` (saída do `tail`).
 
-*   **Sua resposta:**
-    [Comandos, prints e interpretação]
-
+*   ![criando usuarios](/prints/q4_adduser.png)
+*   ![saida do tail](/prints/q4_usuarios.png)
+*   criei os usuarios coloquei suas respectivas senhas indicadas e usei o tail pra ver as ultimas 5 linhas do arquivo
 ---
 
 ### 🧑‍🤝‍🧑 QUESTÃO 5: Grupos das Equipes
