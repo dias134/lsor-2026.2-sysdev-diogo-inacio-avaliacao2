@@ -215,9 +215,9 @@ eu usei o ip route eip addr show pra ver as informações de rede da VM e e depo
 
 > **🖼️ PRINTS:** `q6_fhs.png` (raiz e links simbólicos) e `q6_mkdir_ls_r.png` (árvore criada).
 
-*   **Sua resposta:**
-    [Comandos, prints e interpretação]
-
+*    ![raiz e links simbolicos](/prints/q6_fhs.png)
+*     ![arvore criada](/prints/q6_mkdir_ls_r.png)
+* Inspecionei a raiz do sistema  listando os diretórios principais
 ---
 
 ### 🔒 QUESTÃO 7: Donos e Permissões das Pastas
