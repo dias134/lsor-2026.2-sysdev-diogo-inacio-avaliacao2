@@ -191,9 +191,8 @@ eu usei o ip route eip addr show pra ver as informações de rede da VM e e depo
 
 > **🖼️ PRINTS:** `q5_grupos.png` mostrando os comandos de criação/associação e as saídas do `id` e do `getent`.
 
-*   **Sua resposta:**
-    [Comandos, prints e interpretação]
-
+ ![mostrando saida](/prints/q5_grupos.png)
+ criei os grupos adicionei os usuarios conforme a tabela e conferi em que grupos cada um estava
 ---
 
 ### 📂 QUESTÃO 6: Estrutura de Diretórios (FHS) e Pastas do Evento
