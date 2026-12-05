@@ -148,7 +148,7 @@ eu usei o ip route eip addr show pra ver as informações de rede da VM e e depo
 > **🖼️ PRINTS:** `q3_netstat_antes.png`, `q3_regra_virtualbox.png`, `q3_netstat_listening.png` e `q3_ssh_w.png`.
 ![netstat](/prints/q3_netstat_antes.png)
 > ![netstat](/prints/q3_netstat_depois.png)
-> ![netstat](/prints/q3_netstat_listening.png)
+> ![netstat](/prints/q3_netstat_listening.png.png)
 ![virtualBox](/prints/q3_regra_virtualbox.png)
 > ![ssh](/prints/q3_ssh_w.png)
 ---
