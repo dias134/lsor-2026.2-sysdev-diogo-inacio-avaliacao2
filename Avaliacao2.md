@@ -146,10 +146,11 @@ eu usei o ip route eip addr show pra ver as informações de rede da VM e e depo
 5.  Dentro da sessão SSH, execute `w` e mostre a sessão `pts/0`.
 
 > **🖼️ PRINTS:** `q3_netstat_antes.png`, `q3_regra_virtualbox.png`, `q3_netstat_listening.png` e `q3_ssh_w.png`.
-
-*   **Sua resposta:**
-    [Comandos, prints e interpretação]
-
+![netstat](/prints/q3_netstat_antes.png)
+> ![netstat](/prints/q3_netstat_depois.png)
+> ![netstat](/prints/q3_netstat_listening.png)
+![virtualBox](/prints/q3_regra_virtualbox.png)
+> ![ssh](/prints/q3_ssh_w.png)
 ---
 
 ### 👥 QUESTÃO 4: Criação dos Usuários
