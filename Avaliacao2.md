@@ -108,7 +108,7 @@ NAT e 768 de RAM
 
     | Interface | IP / prefixo | Endereço MAC | Gateway padrão |
     | :--- | :--- | :--- | :--- |
-    | | | | |
+    | enp0s3|10.0.2.15/24 |08:00:27:1a:54:27 | 10.0.2.2|
 
 3.  Faça os testes de conectividade em camadas, do mais próximo ao mais distante:
     ```bash
@@ -120,8 +120,9 @@ NAT e 768 de RAM
 
 > **🖼️ PRINTS:** `q2_ip_addr.png` (saída de `ip addr show` e `ip route`) e `q2_ping.png` (os testes de `ping`).
 
-*   **Sua resposta:**
-    [Comandos, tabela preenchida, prints e interpretação. Se algum ping falhar, diga em qual camada está o problema.]
+eu usei o ip route eip addr show pra ver as informações de rede da VM e e depois fiz os testes de conectividade 
+![ip addr](/prints/q2_ip_addr.png)
+![ping](/prints/q2_ping.png)
 
 ---
 
