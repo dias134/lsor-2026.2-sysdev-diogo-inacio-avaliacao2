@@ -7,11 +7,11 @@
 ---
 
 ## 👤 Identificação do Aluno
-*   **Nome Completo:** [Preencha aqui seu nome]
-*   **Matrícula:** [Preencha aqui sua matrícula]
+*   **Nome Completo:** [Diogo Inacio Alves da silva]
+*   **Matrícula:** [2024327082]
 *   **Seu usuário na VM (Questão 4):** [ex.: joaosilva]
-*   **Link do seu Repositório no GitHub:** [Preencha aqui o link]
-*   **Data de Realização:** [Preencha aqui a data]
+*   **Link do seu Repositório no GitHub:** [http://github.com/dias134/lsor-2026.2-sysdev-diogo-inacio-avaliacao2/]
+*   **Data de Realização:** [05/12/2026]
 
 ---
 
@@ -91,10 +91,10 @@ Você é o responsável pela infraestrutura do **Hackathon IFAL**. O servidor do
 5.  Inicie a VM e faça login com `administrador` / `adminifal`.
 
 > **🖼️ PRINTS:** `q1_vm_importada.png` mostrando a janela do VirtualBox com a VM `avaliacao2-<seunome>` (memória e CPU à vista) e o console da VM com o login feito.
-
-*   **Sua resposta:**
-    [Substitua este texto pelos passos realizados, os prints e a sua frase de interpretação]
-
+> 
+baixei o VM adicionei a pasta com meu nome importei pro oracle virtual Box as configurações foram mudadas pra o modo
+NAT e 768 de RAM
+![VM importada](/prints/q1_VMimportada.png)
 ---
 
 ### 🌐 QUESTÃO 2: Diagnóstico da Rede da VM (NAT)
