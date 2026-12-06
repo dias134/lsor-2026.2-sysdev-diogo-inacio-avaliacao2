@@ -148,7 +148,7 @@ eu usei o ip route eip addr show pra ver as informações de rede da VM e e depo
 > **🖼️ PRINTS:** `q3_netstat_antes.png`, `q3_regra_virtualbox.png`, `q3_netstat_listening.png` e `q3_ssh_w.png`.
 ![netstat](/prints/q3_netstat_antes.png)
 > ![netstat](/prints/q3_netstat_depois.png)
-> ![netstat](/prints/q3_netstat_listening.png.png)
+> ![netstat](/prints/q3_netstat_listening.png)
 ![virtualBox](/prints/q3_regra_virtualbox.png)
 > ![ssh](/prints/q3_ssh_w.png)
 > Configurei um redirecionamento de portas no VirtualBox mapeando a porta 5222 do Windows  para a máquina virtual Ubuntu validou-se a abertura da porta com netstat e acedeu-se remotamente ao servidor via SSH, confirmando a sessão ativa através do comando
@@ -294,10 +294,11 @@ Usando sempre **`su -`**, execute os testes abaixo e mostre o resultado de cada 
 | D | `<seunome>` | `cd /srv/hackathon/web` e `cd /srv/hackathon/mobile`, com `ls` em cada uma | Permitido nas duas |
 
 > **🖼️ PRINTS:** `q9_teste_a.png`, `q9_teste_b.png`, `q9_teste_c.png` e `q9_teste_d.png`. O prompt do usuário precisa aparecer em cada print.
-
-*   **Sua resposta:**
-    [Comandos, prints e, para cada teste, uma frase explicando por que o acesso foi permitido ou negado]
-
+  ![teste_A](/prints/q9_testeA.png)
+![testa_B](/prints/q9_testeB.png)
+![testa_C](/prints/q9_testeC.png)
+![testa_D](/prints/q9_testeD.png)
+> a ana consegue usar o nano por fazer parte da equipe-web mas como ela não faz parte da equipe mobile não pode acessar o diretorio /srv/hackathon/mobile, o visitante não consegue acessar nenhum dos dois porque não faz parte de grupo nenhum, e meu usuario pode acessar os dois diretorios porque faço parte de 2 grupos
 ---
 
 ### 📋 QUESTÃO 10: Lista de Inscritos, Permissões do Arquivo e Filtros de Linhas
