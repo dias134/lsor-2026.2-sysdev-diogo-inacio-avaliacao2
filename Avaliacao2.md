@@ -294,7 +294,7 @@ Usando sempre **`su -`**, execute os testes abaixo e mostre o resultado de cada 
 | D | `<seunome>` | `cd /srv/hackathon/web` e `cd /srv/hackathon/mobile`, com `ls` em cada uma | Permitido nas duas |
 
 > **🖼️ PRINTS:** `q9_teste_a.png`, `q9_teste_b.png`, `q9_teste_c.png` e `q9_teste_d.png`. O prompt do usuário precisa aparecer em cada print.
-  ![teste_A](/prints/q9_testeA.png)
+![teste_A](/prints/q9_testeA.png)
 ![testa_B](/prints/q9_testeB.png)
 ![testa_C](/prints/q9_testeC.png)
 ![testa_D](/prints/q9_testeD.png)
