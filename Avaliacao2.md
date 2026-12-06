@@ -337,9 +337,12 @@ A coordenação precisa de uma lista com todos os inscritos, que só a equipe we
     *   `carla` executa `cat /srv/hackathon/web/inscritos.txt` → deve dar `Permission denied`.
 
 > **🖼️ PRINTS:** `q10_fichas.png` (os `sudo cat`), `q10_nano.png` (o arquivo aberto no `nano`), `q10_head_tail.png` (o `cat`, o `head` e o `tail`), `q10_permissoes.png` (`ls -l` antes e depois) e `q10_teste_bruno_carla.png`.
+![teste_A](/prints/q10_fichas.png)
+![testa_B](/prints/q10_nano.png)
+![testa_C](/prints/q10_head_tail.png)
+![testa_D](/prints/q10_permissoes.png)
+![testa_D](/prints/q10_bruno_carla.png)
 
-*   **Sua resposta:**
-    [Comandos, prints e interpretação. Diga em uma frase por que `bruno` consegue ler a lista e `carla` não.]
-
+no primeiro print foi usado o sudo cat pra ver as fichas no segundo foi usado nano pra criar uma lista dos inscritos no terceiro usei head para ver as 3 primeiras linhas e o tail para ver as 2 ultimas linhas do arquivo inscritos.txt, no quarto eu usei ls -l pra ver as permissoes e usei o sudo chown e o sudo chmod para mudar os donos para o administrador do grupo e o grupo equipe-web dando acesso a ler e escrever. o bruno conseguiu acessar porque faz parte do grupo web e a carla não conseguiu acessar porque não faz parte do grupo e nem e dona 
 ---
 *Fim da Avaliação. Confira se o `Avaliacao2.md` e todos os prints da pasta `prints/` estão no seu repositório e envie o link direto deste arquivo no formulário indicado pelo professor, dentro do prazo.*
