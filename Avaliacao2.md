@@ -235,9 +235,9 @@ eu usei o ip route eip addr show pra ver as informações de rede da VM e e depo
 
 > **🖼️ PRINTS:** `q7_antes_depois.png` (com os comandos `chown`/`chmod` e o `ls -ld` antes e depois) e `q7_readme_660.png`.
 
-*   **Sua resposta:**
-    [Comandos, prints e interpretação]
-
+![raiz e links simbolicos](/prints/q7_antes_depois.png)
+ ![arvore criada](/prints/q7_readme_660.png)
+ Configurou o acesso remoto SSH ao servidor Ubuntu via redirecionamento de portas criaram-se os grupos de trabalho (equipe-web e equipe-mobile) com os respetivos utilizadores e aplicaram-se permissões restritas (770) às pastas em /srv/hackathon para isolar e proteger os ficheiros de cada equipe
 ---
 
 ### 📝 QUESTÃO 8: Ficha de Inscrição de Cada Participante (`su -`)
