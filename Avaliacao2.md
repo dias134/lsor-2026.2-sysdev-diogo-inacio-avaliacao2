@@ -1,4 +1,4 @@
-# 📑 CADERNO DE RESPOSTAS: AVALIAÇÃO PRÁTICA II
+ # 📑 CADERNO DE RESPOSTAS: AVALIAÇÃO PRÁTICA II
 ## Disciplina: Laboratório de Sistemas Operacionais e Redes (LSOR)
 **Professor:** Alaelson Jatobá  
 **Semestre Letivo:** 2026.02  
@@ -276,10 +276,10 @@ eu usei o ip route eip addr show pra ver as informações de rede da VM e e depo
     ```
 
 > **🖼️ PRINTS:** `q8_inscricao.png` (a ficha do **seu** usuário com `cat` e `pwd`) e `q8_su_x_su_hifen.png` (os dois `pwd` diferentes).
-
-*   **Sua resposta:**
-    [Comandos, prints e interpretação. Diga em uma frase por que os dois `pwd` deram resultados diferentes.]
-
+![raiz e links simbolicos](/prints/q8_inscricao.png)
+ ![arvore criada](/prints/q8_su_x_su_hifen.png)
+o su deixa o ambiente anterior que estava em o usuario estava trabalhando e o su - carrega o ambiente inteiro pessoal do usuario deixando
+o ambiente anterior pra tras 
 ---
 
 ### 🕵️ QUESTÃO 9: Testes de Isolamento entre as Equipes
