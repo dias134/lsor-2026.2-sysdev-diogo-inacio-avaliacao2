@@ -91,7 +91,7 @@ Você é o responsável pela infraestrutura do **Hackathon IFAL**. O servidor do
 5.  Inicie a VM e faça login com `administrador` / `adminifal`.
 
 > **🖼️ PRINTS:** `q1_vm_importada.png` mostrando a janela do VirtualBox com a VM `avaliacao2-<seunome>` (memória e CPU à vista) e o console da VM com o login feito.
-> 
+
 baixei o VM adicionei a pasta com meu nome importei pro oracle virtual Box as configurações foram mudadas pra o modo
 NAT e 768 de RAM
 ![VM importada](/prints/q1_VMimportada.png)
