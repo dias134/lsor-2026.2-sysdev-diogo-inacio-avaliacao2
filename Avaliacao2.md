@@ -120,7 +120,9 @@ NAT e 768 de RAM
 
 > **🖼️ PRINTS:** `q2_ip_addr.png` (saída de `ip addr show` e `ip route`) e `q2_ping.png` (os testes de `ping`).
 
-eu usei o ip route eip addr show pra ver as informações de rede da VM e e depois fiz os testes de conectividade 
+primeiro eu utilizei os comandos ip route e ip addr show para verificar as rotas de rede o gateway padrão e o endereço IP da máquina virtual
+logo Em seguida eu fiz os testes de conectividade com os comandos ping utilizando os endereços 127.0.0.1, 10.0.2.2, 8.8.8.8 
+Todos os testes foram concluídos  confirmei que a VM possui comunicação local acesso ao gateway e conectividade com a internet incluindo resolução DNS
 ![ip addr](/prints/q2_ip_addr.png)
 ![ping](/prints/q2_ping.png)
 
